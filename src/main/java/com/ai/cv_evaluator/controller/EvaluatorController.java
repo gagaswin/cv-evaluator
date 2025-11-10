@@ -1,27 +1,25 @@
 package com.ai.cv_evaluator.controller;
 
-import com.ai.cv_evaluator.model.dto.EvaluateResponseDto;
-import com.ai.cv_evaluator.model.dto.ResultResponseDto;
 import com.ai.cv_evaluator.model.dto.UploadResponseDto;
-import com.ai.cv_evaluator.service.CvService;
+import com.ai.cv_evaluator.service.EvaluatorService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.multipart.MultipartFile;
-
-import java.net.URI;
 
 @RestController
 @RequiredArgsConstructor
 @RequestMapping("/api/v1/cv-evaluator")
-public class CvController {
-  private final CvService cvService;
+public class EvaluatorController {
+  private final EvaluatorService evaluatorService;
 
   @PostMapping("/upload")
-  public ResponseEntity<UploadResponseDto> upload(MultipartFile file) {
-    UploadResponseDto upload = cvService.upload(file);
+  public ResponseEntity<UploadResponseDto> upload(@RequestParam("cv") MultipartFile cv,
+                                                  @RequestParam("project_report") MultipartFile projectReport) {
+    UploadResponseDto upload = evaluatorService.upload(cv, projectReport);
     return ResponseEntity.ok().body(upload);
   }
 

@@ -7,7 +7,11 @@ import lombok.Data;
 @Data
 @Builder
 public class UploadResponseDto {
-  private Integer id;
+  @JsonProperty("cv_id")
+  private Integer cvId;
+
+  @JsonProperty("project_report_id")
+  private Integer projectReportId;
 
   @JsonProperty("upload_status")
   private String uploadStatus;

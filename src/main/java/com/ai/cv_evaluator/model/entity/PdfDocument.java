@@ -7,17 +7,17 @@ import lombok.Data;
 @Data
 @Builder
 @Entity
-public class Cv {
+public class PdfDocument {
   @Id
   @GeneratedValue(strategy = GenerationType.IDENTITY)
   private Integer id;
 
-  @Column(name = "cv_path", nullable = false)
-  private String cvPath;
+  @Column(name = "type", nullable = false)
+  private String type;
+
+  @Column(name = "path", nullable = false)
+  private String path;
 
   @Column(name = "status", nullable = false)
   private String status;
-
-  @Column(name = "result")
-  private String result;
 }

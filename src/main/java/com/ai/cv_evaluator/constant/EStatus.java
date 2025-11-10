@@ -6,7 +6,8 @@ import lombok.Getter;
 @Getter
 @AllArgsConstructor
 public enum EStatus {
-  UPLOAD("upload"),
+  UPLOAD_SUCCESS("upload success"),
+  UPLOAD_FAILED("upload failed"),
   QUEUED("queued"),
   PROCESSING("processing"),
   COMPLETED("completed");
