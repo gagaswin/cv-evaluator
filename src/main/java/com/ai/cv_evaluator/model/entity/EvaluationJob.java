@@ -20,10 +20,10 @@ public class EvaluationJob {
   private String jobTitle;
 
   @Column(name = "cv_id", nullable = false)
-  private Integer cvId;
+  private Long cvId;
 
   @Column(name = "report_id", nullable = false)
-  private Integer reportId;
+  private Long reportId;
 
   @Column(name = "status", nullable = false)
   private String status;

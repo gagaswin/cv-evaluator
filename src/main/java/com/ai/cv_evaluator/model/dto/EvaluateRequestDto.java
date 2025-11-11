@@ -11,8 +11,8 @@ public class EvaluateRequestDto {
   private String jobTitle;
 
   @JsonProperty("cv_id")
-  private String cvId;
+  private Long cvId;
 
   @JsonProperty("report_id")
-  private String reportId;
+  private Long reportId;
 }

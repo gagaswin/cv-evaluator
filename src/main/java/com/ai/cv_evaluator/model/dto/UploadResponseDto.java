@@ -8,10 +8,10 @@ import lombok.Data;
 @Builder
 public class UploadResponseDto {
   @JsonProperty("cv_id")
-  private Integer cvId;
+  private Long cvId;
 
   @JsonProperty("project_report_id")
-  private Integer projectReportId;
+  private Long projectReportId;
 
   @JsonProperty("upload_status")
   private String uploadStatus;

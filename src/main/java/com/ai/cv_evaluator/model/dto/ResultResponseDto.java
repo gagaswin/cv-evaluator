@@ -6,7 +6,7 @@ import lombok.Data;
 @Data
 @Builder
 public class ResultResponseDto {
-  private Integer id;
+  private Long id;
   private String status;
   private ResultDto result;
 }

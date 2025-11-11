@@ -5,5 +5,5 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 @Repository
-public interface EvaluationJobRepository extends JpaRepository<EvaluationJob, Integer> {
+public interface EvaluationJobRepository extends JpaRepository<EvaluationJob, Long> {
 }

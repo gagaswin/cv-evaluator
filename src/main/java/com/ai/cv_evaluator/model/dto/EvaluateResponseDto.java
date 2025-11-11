@@ -6,6 +6,6 @@ import lombok.Data;
 @Data
 @Builder
 public class EvaluateResponseDto {
-  private Integer id;
+  private Long id;
   private String status;
 }
